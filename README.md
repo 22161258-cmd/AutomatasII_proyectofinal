@@ -2,8 +2,6 @@
 
 TopScript es un compilador académico para un lenguaje de dominio específico de presupuestos personales. Analiza programas, valida tipos y ámbitos, genera cuádruplos, aplica optimizaciones y permite ejecutarlos con un intérprete de referencia o generar ensamblador NASM x86 de 32 bits.
 
-Repositorio: [22161258-cmd/automasII](https://github.com/22161258-cmd/automasII).
-
 ## Requisitos
 
 - Python 3.8 o posterior.
